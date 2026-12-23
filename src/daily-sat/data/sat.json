@@ -1,8 +1,8 @@
 {
-  "name": "STARLINK-31979",
-  "noradId": "59964",
-  "date": "2026-12-22",
-  "startUtc": "2026-12-22T00:00:00.000Z",
+  "name": "STARLINK-36900",
+  "noradId": "67973",
+  "date": "2026-12-23",
+  "startUtc": "2026-12-23T00:00:00.000Z",
   "stepSeconds": 30,
   "windowSeconds": 172800,
   "periodSeconds": 5631,
